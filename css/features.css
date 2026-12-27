@@ -4,6 +4,7 @@
   line-height: 1.11;
   letter-spacing: 0.02em;
   color: var(--contrast-high);
+  margin-bottom: 8px;
 }
 
 #features h3 {
@@ -16,4 +17,5 @@
 
 #features p {
   color: var(--text-primary);
+  margin-bottom: 8px;
 }

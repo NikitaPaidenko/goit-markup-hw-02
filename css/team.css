@@ -8,10 +8,14 @@
   line-height: 1.11;
   letter-spacing: 0.02em;
   color: var(--contrast-high);
+  text-align: center;
+  margin-bottom: 16px;
 }
 
 #team li {
   background-color: var(--surface-primary);
+  text-align: center;
+  padding-bottom: 16px;
 }
 
 #team h3 {
@@ -20,9 +24,9 @@
   line-height: 1.2;
   letter-spacing: 0.02em;
   color: var(--contrast-high);
+  margin-top: 8px;
 }
 
 #team p {
   color: var(--text-primary);
 }
-
