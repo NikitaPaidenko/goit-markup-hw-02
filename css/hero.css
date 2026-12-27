@@ -25,3 +25,19 @@
 #hero button:focus {
   background-color: var(--brand-pressed);
 }
+
+#hero {
+  background-color: var(--surface-hero);
+  padding: 24px 16px 16px;
+}
+
+#hero h1 {
+  max-width: 420px;
+  margin: 0 auto;
+  text-align: center;
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.07;
+  letter-spacing: 0.02em;
+  color: var(--surface-primary);
+}
