@@ -20,11 +20,3 @@
   color: var(--surface-default);
 }
 
-#footer {
-  padding: 96px 0;
-}
-
-#footer a {
-  display: inline-block;
-  margin-bottom: 16px;
-}
