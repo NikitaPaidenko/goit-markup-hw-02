@@ -1,0 +1,27 @@
+#hero {
+  background-color: var(--surface-hero);
+}
+
+#hero h1 {
+  font-weight: 700;
+  font-size: 56px;
+  line-height: 1.07;
+  letter-spacing: 0.02em;
+  color: var(--surface-primary);
+}
+
+#hero button {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+  color: var(--surface-primary);
+  background-color: var(--brand-default);
+  cursor: pointer;
+}
+
+#hero button:hover,
+#hero button:focus {
+  background-color: var(--brand-pressed);
+}

@@ -1,0 +1,47 @@
+#header a {
+  font-family: 'Raleway', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--contrast-high);
+}
+
+#header > a span {
+  color: var(--brand-default);
+}
+
+#header nav a {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--contrast-high);
+}
+
+#header nav a:hover,
+#header nav a:focus {
+  color: var(--brand-pressed);
+}
+
+#header address {
+  font-style: normal;
+}
+
+#header address a {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: var(--text-primary);
+}
+
+#header address a:hover,
+#header address a:focus {
+  color: var(--brand-pressed);
+}
