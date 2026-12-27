@@ -17,3 +17,20 @@
 #portfolio p {
   color: var(--text-primary);
 }
+#features,
+#team,
+#portfolio {
+  padding: 96px 0;
+}
+
+section h2 {
+  margin-bottom: 48px;
+}
+
+section h3 {
+  margin-bottom: 8px;
+}
+
+section li + li {
+  margin-top: 24px;
+}

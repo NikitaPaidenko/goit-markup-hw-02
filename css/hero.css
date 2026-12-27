@@ -25,3 +25,15 @@
 #hero button:focus {
   background-color: var(--brand-pressed);
 }
+
+#hero {
+  padding: 112px 0;
+}
+
+#hero h1 {
+  margin-bottom: 24px;
+}
+
+#hero button {
+  padding: 16px 32px;
+}
