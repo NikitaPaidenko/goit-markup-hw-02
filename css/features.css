@@ -1,33 +1,19 @@
-#features {
-  padding: 12px 0;
-}
-
-#features h2 {
+.features-title {
   font-weight: 700;
   font-size: 36px;
   line-height: 1.11;
   letter-spacing: 0.02em;
   color: var(--contrast-high);
-  margin-bottom: 12px;
 }
 
-#features ul {
-  padding-left: 24px;
-}
-
-#features li + li {
-  margin-top: 16px;
-}
-
-#features h3 {
+.features-subtitle {
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: 0.02em;
   color: var(--contrast-high);
-  margin-bottom: 8px;
 }
 
-#features p {
+.features-text {
   color: var(--text-primary);
 }

@@ -1,62 +1,45 @@
-#header {
-  padding: 12px 16px;
-}
-
-#header a {
+.logo {
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.17;
+  line-height: 1.33;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--contrast-high);
 }
 
-#header > a span {
+.logo-accent {
   color: var(--brand-default);
 }
 
-#header nav {
-  margin-top: 8px;
-  padding-left: 16px;
-}
-
-#header nav a {
+.nav-link {
   font-family: 'Roboto', sans-serif;
   font-weight: 500;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
-  text-transform: none;
   color: var(--contrast-high);
 }
 
-#header nav a:hover,
-#header nav a:focus {
+.nav-link:hover,
+.nav-link:focus {
   color: var(--brand-pressed);
 }
 
-#header address {
-  margin-top: 8px;
-  padding-left: 16px;
+.address {
   font-style: normal;
 }
 
-#header address li + li {
-  margin-top: 4px;
-}
-
-#header address a {
+.address-link {
   font-family: 'Roboto', sans-serif;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
-  text-transform: none;
   color: var(--text-primary);
 }
 
-#header address a:hover,
-#header address a:focus {
+.address-link:hover,
+.address-link:focus {
   color: var(--brand-pressed);
 }

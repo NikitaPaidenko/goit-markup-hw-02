@@ -1,21 +1,21 @@
-#footer {
+.page-footer {
   background-color: var(--contrast-high);
 }
 
-#footer a {
+.footer-logo {
   font-family: 'Raleway', sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.17;
+  line-height: 1.33;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--surface-default);
 }
 
-#footer a span {
+.footer-logo .logo-accent {
   color: var(--brand-default);
 }
 
-#footer p {
+.footer-text {
   color: var(--surface-default);
 }

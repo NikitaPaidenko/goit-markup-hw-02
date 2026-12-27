@@ -1,32 +1,29 @@
-#team {
+.team {
   background-color: var(--surface-default);
 }
 
-#team h2 {
+.team-title {
   font-weight: 700;
   font-size: 36px;
   line-height: 1.11;
   letter-spacing: 0.02em;
   color: var(--contrast-high);
   text-align: center;
-  margin-bottom: 16px;
 }
 
-#team li {
+.team-item {
   background-color: var(--surface-primary);
   text-align: center;
-  padding-bottom: 16px;
 }
 
-#team h3 {
+.team-name {
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
   letter-spacing: 0.02em;
   color: var(--contrast-high);
-  margin-top: 8px;
 }
 
-#team p {
+.team-role {
   color: var(--text-primary);
 }
